@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+server/database.sqlite
+server/database.sqlite-journal
+client/dist/
+server/rovaris.db
+server/rovaris.db-journal
+
+# Database and test data
+server/*.sqlite
+server/*.sqlite-shm
+server/*.sqlite-wal
+server/rovaris-data.json
